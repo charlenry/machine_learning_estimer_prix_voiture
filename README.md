@@ -4,7 +4,7 @@
 Je m'appelle **Charles-Henri SAINT-MARS** et je suis très intéressé par l'**IA**, la **Data Science** et le **Machine Learning**. Les notebooks de ce dépôt sont mes notes de travaux pratiques sur la création d'un modèle de Machine Learning pour estimer le prix optimal d'une voiture d'occasion en fonction de son poids à vide. J'ai utilisé une approche avec la bibliothèque **Sklearn** et une autre approche avec une bibliothèque de classes et de méthodes personnalisées en Python exploitant **la méthode des moindres carrés**. Par la suite, les modèles de chaque approche sont implémentés dans une application Python comme pour répondre à un besoin métier.
 
 ## Projet de Machine Learning pour estimer le juste prix d'une voiture d'occasion via une application
-### Travaux pratiques réalisés à partir du cours de Machine Learning de José AFOUDA
+### Travaux pratiques réalisés à partir du cours de Machine Learning de Josué AFOUDA
 Remarque : La méthode des moindres carrés, via des classes et méthodes personnalisées, pour créer le modèle de régression linéaire est une approche personnelle.
 
 ## Scénario du projet :
